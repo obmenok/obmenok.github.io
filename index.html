@@ -4,34 +4,140 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="yandex-verification" content="aefb0a129e969c4d" />
-  <title>Цифровой архив газеты «Вятский Наблюдатель» (1991–2010)</title>
-  <meta name="description" content="Полный цифровой архив кировского еженедельника «Вятский Наблюдатель» за 1991–2010 годы: 1 028 выпусков, 21 798 статей, лента новостей 2001–2005 и гостевая книга.">
+  <title>Цифровой архив вятской прессы — «Вятский Наблюдатель» и «Вятский край»</title>
+  <meta name="description" content="Электронные архивы кировских газет 1990–2000-х годов: «Вятский Наблюдатель» (1991–2010, 21 798 статей) и «Вятский край» (2001–2009, 8 119 статей).">
   <meta name="robots" content="index, follow">
   <style>
-    body { margin: 0; padding: 40px 20px; background: #faf8f4; color: #1c1b19; font-family: Georgia, "Times New Roman", serif; line-height: 1.65; }
-    .card { max-width: 680px; margin: 0 auto; background: #fff; border: 1px solid #ded8cc; border-top: 4px solid #184e77; border-radius: 6px; padding: 32px 36px; box-shadow: 0 4px 18px rgba(0,0,0,0.05); }
-    h1 { margin: 0 0 12px; font-size: 26px; line-height: 1.25; }
-    p { margin: 0 0 16px; color: #3a3834; font-size: 17px; }
-    .cta { display: inline-block; padding: 11px 22px; background: #184e77; color: #fff; text-decoration: none; border-radius: 5px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 15px; font-weight: 600; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 56px;
+      background: #faf8f4;
+      color: #1c1b19;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .header {
+      text-align: center;
+      border-bottom: 3px double #2c2a26;
+      padding-bottom: 18px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #5f5b52;
+      margin-bottom: 6px;
+    }
+    .header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4vw, 38px);
+      line-height: 1.18;
+      color: #11100e;
+    }
+    .header p {
+      margin: 0;
+      color: #5f5b52;
+      font-size: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 22px;
+      align-items: stretch;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      border: 1px solid #ded8cc;
+      border-top: 4px solid #184e77;
+      border-radius: 6px;
+      padding: 28px 30px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+    }
+    .card.vk { border-top-color: #1a438a; }
+    .badge {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #8b2635;
+      margin-bottom: 6px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 24px; line-height: 1.25; color: #11100e; }
+    .card p { margin: 0 0 18px; color: #3a3834; font-size: 16px; flex: 1; }
+    .cta {
+      display: inline-block;
+      padding: 11px 22px;
+      background: #184e77;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+    }
     .cta:hover { background: #0e3554; }
-    .links { margin-top: 22px; padding-top: 16px; border-top: 1px solid #e6e0d5; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 14px; display: flex; flex-wrap: wrap; gap: 14px; }
+    .card.vk .cta { background: #1a438a; }
+    .card.vk .cta:hover { background: #0f2c61; }
+    .links {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid #e6e0d5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+    }
     .links a { color: #184e77; text-decoration: none; }
+    .card.vk .links a { color: #1a438a; }
     .links a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <main class="card">
-    <h1>Цифровой архив газеты «Вятский Наблюдатель» (1991–2010)</h1>
-    <p>Полная электронная подшивка независимого информационно-аналитического еженедельника Кировской области: 1 028 выпусков, 21 798 статей, ежедневная лента новостей 2001–2005 годов, архив опросов и гостевая книга.</p>
-    <p><a class="cta" href="/nabludatel/">Открыть архив газеты →</a></p>
-    <nav class="links" aria-label="Разделы архива">
-      <a href="/nabludatel/">Все годы (1991–2010)</a>
-      <a href="/nabludatel/search.htm">Поиск по архиву</a>
-      <a href="/nabludatel/lentad36b.htm">Лента новостей</a>
-      <a href="/nabludatel/guestbook/guestbook.htm">Гостевая книга</a>
-      <a href="/nabludatel/vote.htm">Архив опросов</a>
-      <a href="/nabludatel/about.htm">О газете</a>
-    </nav>
-  </main>
+  <div class="wrap">
+    <header class="header">
+      <div class="kicker">Кировская область · Веб-архивы периодики</div>
+      <h1>Цифровой архив вятской прессы</h1>
+      <p>Восстановленные электронные подшивки региональных газет 1991–2010 годов с полнотекстовым поиском</p>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div class="badge">1991–2010 · Полный архив</div>
+        <h2>Газета «Вятский Наблюдатель»</h2>
+        <p>Полная электронная подшивка независимого информационно-аналитического еженедельника Кировской области: 1 028 выпусков, 21 798 статей, ежедневная лента новостей 2001–2005 годов, архив опросов и гостевая книга.</p>
+        <div><a class="cta" href="/nabludatel/">Открыть архив газеты →</a></div>
+        <nav class="links" aria-label="Разделы Вятского Наблюдателя">
+          <a href="/nabludatel/">Все годы (1991–2010)</a>
+          <a href="/nabludatel/search.htm">Поиск по архиву</a>
+          <a href="/nabludatel/lentad36b.htm">Лента новостей</a>
+          <a href="/nabludatel/guestbook/guestbook.htm">Гостевая книга</a>
+          <a href="/nabludatel/vote.htm">Архив опросов</a>
+          <a href="/nabludatel/about.htm">О газете</a>
+        </nav>
+      </article>
+
+      <article class="card vk">
+        <div class="badge">2001 — ноябрь 2009 · Избранный архив</div>
+        <h2>Газета «Вятский край»</h2>
+        <p>Восстановленная по снимкам Wayback Machine подборка старой статической версии сайта <code>vk-smi.ru</code>: 1 573 выпуска, 8 119 статей, более тысячи архивных фотографий и молодёжное приложение «Комсомольское племя».</p>
+        <div><a class="cta" href="/vk_smi/">Открыть архив газеты →</a></div>
+        <nav class="links" aria-label="Разделы Вятского края">
+          <a href="/vk_smi/">Все годы (2001–2009)</a>
+          <a href="/vk_smi/search.html">Поиск по архиву</a>
+          <a href="/vk_smi/plemya/index.html">Комсомольское племя</a>
+          <a href="/vk_smi/rubrics/index.html">Рубрики</a>
+        </nav>
+      </article>
+    </main>
+  </div>
 </body>
 </html>
