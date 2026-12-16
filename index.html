@@ -100,6 +100,19 @@
     .links a { color: #184e77; text-decoration: none; }
     .card.vk .links a { color: #1a438a; }
     .links a:hover { text-decoration: underline; }
+    @supports (grid-template-rows: subgrid) {
+      @media (min-width: 720px) {
+        .grid { grid-template-columns: repeat(2, 1fr); row-gap: 0; }
+        .card {
+          display: grid;
+          grid-template-rows: subgrid;
+          grid-row: span 5;
+          row-gap: 0;
+          align-items: start;
+        }
+        .card p { flex: none; }
+      }
+    }
   </style>
 </head>
 <body>
