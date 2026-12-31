@@ -1,4 +1,11 @@
 User-agent: *
 Allow: /
+Disallow: /iskra/admin.html
+Disallow: /iskra/qa_review.html
+Disallow: /oparino-research/admin.html
+Disallow: /oparino-research/research-admin.html
+
 Sitemap: https://obmenok.github.io/nabludatel/sitemap.xml
 Sitemap: https://obmenok.github.io/vk_smi/sitemap.xml
+Sitemap: https://obmenok.github.io/iskra/sitemap.xml
+Sitemap: https://obmenok.github.io/oparino-research/sitemap.xml
